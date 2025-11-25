@@ -1,0 +1,236 @@
+// 🎨 General Styles
+.about-container {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: linear-gradient(135deg, #f9fafb, #eef2f3);
+  padding: 3rem 2rem;
+  text-align: center;
+  min-height: 100vh;
+}
+
+// 🌟 Header Section
+.about-header {
+  margin-bottom: 3rem;
+  h1 {
+    font-size: 2.8rem;
+    color: #0056b3;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .tagline {
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 0.5rem;
+    font-style: italic;
+  }
+}
+
+// 🏢 Company Info
+.company-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+
+  .info-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    h3 {
+      color: #0078d4;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: #444;
+      font-size: 1rem;
+    }
+  }
+}
+
+// 📊 Stats Section
+.stats-section {
+  margin: 3rem 0;
+
+  h2 {
+    font-size: 1.8rem;
+    color: #004085;
+    margin-bottom: 1.5rem;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .stat-card {
+    background: #0078d4;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #005fa3;
+      transform: scale(1.05);
+    }
+
+    h3 {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+  }
+}
+
+// 🏆 Awards
+.awards-section {
+  margin: 3rem 0;
+  h2 {
+    color: #004085;
+    margin-bottom: 1.5rem;
+  }
+
+  .awards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .award-card {
+    background: #ffffff;
+    border-left: 5px solid #0078d4;
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+
+    h3 {
+      color: #0078d4;
+      margin-bottom: 0.3rem;
+    }
+
+    p {
+      color: #333;
+      margin-bottom: 0.3rem;
+    }
+  }
+}
+
+// 👥 Shareholders
+.shareholders-section {
+  margin: 3rem 0;
+
+  h2 {
+    color: #004085;
+    margin-bottom: 1.5rem;
+  }
+
+  .shareholders {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .shareholder-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 1rem;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 0.8rem;
+      object-fit: cover;
+    }
+
+    h3 {
+      color: #0056b3;
+      margin-bottom: 0.3rem;
+    }
+
+    p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// 💌 Contact Section
+.contact-section {
+  margin: 3rem 0;
+
+  h2 {
+    color: #004085;
+    margin-bottom: 1.2rem;
+  }
+
+  .contact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+  }
+
+  .contact-card {
+    background: #ffffff;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+
+    h3 {
+      color: #0078d4;
+      margin-bottom: 0.3rem;
+    }
+
+    p {
+      color: #333;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// ⚡ Footer
+.footer {
+  background: #003366;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+  margin-top: 3rem;
+
+  .footer-content {
+    p {
+      margin: 0.2rem 0;
+    }
+
+    .location {
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+  }
+}

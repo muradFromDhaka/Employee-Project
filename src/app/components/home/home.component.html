@@ -1,0 +1,38 @@
+<div class="home-container">
+  <!-- Greeting Section -->
+  <div class="welcome">
+    <h1>{{ getGreeting() }}</h1>
+    <h2>{{ title }}</h2>
+    <p class="subtitle">{{ subtitle }}</p>
+    <p class="date">📅 {{ today }}</p>
+  </div>
+
+  <!-- MD Card -->
+  <div class="md-card">
+    <img src="assets/md.jpg" alt="Managing Director" class="md-photo" />
+    <div class="md-info">
+      <h3>👤 Mohammad Ziaul Islam Murad</h3>
+      <p>Managing Director, Employee Management System</p>
+      <p class="quote">“Efficiency starts with proper organization.”</p>
+    </div>
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="btn-group">
+    <a routerLink="/employees/add" class="btn add-btn">➕ Add Employee</a>
+    <a routerLink="/employees/list" class="btn list-btn">📋 Employee List</a>
+  </div>
+
+  <!-- Info Card -->
+  <div class="info-card">
+    <h3>👥 Total Employees: {{ totalEmployees }}</h3>
+    <p>Manage employee data including personal details, positions, and salaries all in one place.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© {{ today | date:'yyyy' }} Employee Management System | Built with ❤️ in Angular</p>
+</footer>
+
+

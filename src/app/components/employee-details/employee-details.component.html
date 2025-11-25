@@ -1,0 +1,27 @@
+<div class="employee-details-container" *ngIf="employee; else notFound">
+  <h2>Employee Details</h2>
+
+  <div class="detail"><strong>Name:</strong> {{ employee.name }}</div>
+  <div class="detail"><strong>Email:</strong> {{ employee.email }}</div>
+  <div class="detail"><strong>Position:</strong> {{ employee.position }}</div>
+  <div class="detail">
+    <strong>Salary:</strong> {{ employee.salary | currency }}
+  </div>
+  <div class="detail">
+    <strong>Joining Date:</strong>
+    {{ employee.joiningDate | date : "yyyy-MM-dd" }}
+  </div>
+  <div class="detail">
+    <strong>Date of Birth:</strong>
+    {{ employee.DateOfBirth | date : "yyyy-MM-dd" }}
+  </div>
+
+  <button (click)="goBack()">← Back to List</button>
+</div>
+
+<ng-template #notFound>
+  <div class="not-found">
+    <h3>Employee not found!</h3>
+    <button (click)="goBack()">← Back to List</button>
+  </div>
+</ng-template>

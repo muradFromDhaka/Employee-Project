@@ -1,0 +1,103 @@
+<div class="about-container">
+
+  <!-- 🔹 Header Section -->
+  <header class="about-header">
+    <h1>{{ companyName }}</h1>
+    <p class="tagline">Innovating Technology, Empowering Businesses</p>
+  </header>
+
+  <!-- 🔹 Company Info -->
+  <section class="company-info">
+    <div class="info-card">
+      <h3>📅 Established</h3>
+      <p>{{ established }}</p>
+    </div>
+    <div class="info-card">
+      <h3>📍 Location</h3>
+      <p>{{ location }}</p>
+    </div>
+    <div class="info-card">
+      <h3>🎯 Mission</h3>
+      <p>{{ mission }}</p>
+    </div>
+    <div class="info-card">
+      <h3>🌐 Vision</h3>
+      <p>{{ vision }}</p>
+    </div>
+  </section>
+
+  <!-- 🔹 Company Stats -->
+  <section class="stats-section">
+    <h2>Company Overview</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>{{ companyStats.employees }}</h3>
+        <p>Employees</p>
+      </div>
+      <div class="stat-card">
+        <h3>{{ companyStats.projectsCompleted }}</h3>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-card">
+        <h3>{{ companyStats.globalClients }}</h3>
+        <p>Global Clients</p>
+      </div>
+      <div class="stat-card">
+        <h3>{{ companyStats.satisfactionRate }}</h3>
+        <p>Client Satisfaction</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Awards -->
+  <section class="awards-section">
+    <h2>🏆 Our Achievements</h2>
+    <div class="awards">
+      <div class="award-card" *ngFor="let award of awards">
+        <h3>{{ award.title }}</h3>
+        <p><strong>Year:</strong> {{ award.year }}</p>
+        <p>{{ award.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Shareholders -->
+  <section class="shareholders-section">
+    <h2>Our Shareholders</h2>
+    <div class="shareholders">
+      <div class="shareholder-card" *ngFor="let sh of shareholders">
+        <img [src]="sh.photo" [alt]="sh.name" />
+        <h3>{{ sh.name }}</h3>
+        <p>{{ sh.position }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Contact Section -->
+  <section class="contact-section">
+    <h2>Get in Touch</h2>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <h3>📧 Email</h3>
+        <p>{{ contact.email }}</p>
+      </div>
+      <div class="contact-card">
+        <h3>📞 Phone</h3>
+        <p>{{ contact.phone }}</p>
+      </div>
+      <div class="contact-card">
+        <h3>🌍 Website</h3>
+        <p>{{ contact.website }}</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- 🔹 Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>© {{ companyName }} {{ currentYear }}. All rights reserved.</p>
+    <p class="location">📍 {{ location }}</p>
+  </div>
+</footer>

@@ -1,0 +1,49 @@
+<div class="employee-form-container">
+  <h2>{{ id ? 'Edit Employee' : 'Add Employee' }}</h2>
+
+  <form [formGroup]="employeeForm" (ngSubmit)="save()">
+    <div>
+      <label>Name:</label>
+      <input formControlName="name" />
+      <div *ngIf="employeeForm.get('name')?.touched && employeeForm.get('name')?.invalid">
+        Name is required.
+      </div>
+    </div>
+
+    <div>
+      <label>Email:</label>
+      <input formControlName="email" type="email" />
+      <div *ngIf="employeeForm.get('email')?.touched && employeeForm.get('email')?.invalid">
+        Valid Email is required.
+      </div>
+    </div>
+
+    <div>
+      <label>Position:</label>
+      <input formControlName="position" />
+      <div *ngIf="employeeForm.get('position')?.touched && employeeForm.get('position')?.invalid">
+        Position is required.
+      </div>
+    </div>
+
+    <div>
+      <label>Salary:</label>
+      <input formControlName="salary" type="number" />
+      <div *ngIf="employeeForm.get('salary')?.touched && employeeForm.get('salary')?.invalid">
+        Salary is required.
+      </div>
+    </div>
+
+    <div>
+      <label>Joining Date:</label>
+      <input formControlName="joiningDate" type="date" />
+    </div>
+
+    <div>
+      <label>Date of Birth:</label>
+      <input formControlName="DateOfBirth" type="date" />
+    </div>
+
+    <button type="submit">{{ id ? 'Update' : 'Add' }} Employee</button>
+  </form>
+</div>

@@ -1,0 +1,37 @@
+<div class="employee-container">
+  <h2>Employee List</h2>
+  <a routerLink="/employees/add" class="btn-add">➕ Add Employee</a>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Position</th>
+        <th>Salary</th>
+        <th>Joining Date</th>
+        <th>Date of Birth</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let emp of employees">
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.email }}</td>
+        <td>{{ emp.position }}</td>
+        <td>{{ emp.salary | currency }}</td>
+        <td>{{ emp.joiningDate | date : "yyyy-MM-dd" }}</td>
+        <td>{{ emp.DateOfBirth | date : "yyyy-MM-dd" }}</td>
+        <td>
+          <button (click)="edit(emp.id)">Edit</button>
+          <button (click)="view(emp.id)">View</button>
+          <button (click)="delete(emp.id)" class="delete">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="home-link">
+    <a routerLink="/home" routerLinkActive="active" class="abc">Home</a>
+  </div>
+</div>
